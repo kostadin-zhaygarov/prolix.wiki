@@ -1,1 +1,1 @@
-Welcome to the prolix wiki!
+Welcome to the prolix wiki! Prolix project is a list with adservers and other content that server advertisements.
